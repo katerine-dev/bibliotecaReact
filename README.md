@@ -1,2 +1,1 @@
-# bibliotecaReact
-Repositório para exercício da EBAC
+# Lista de Livros
